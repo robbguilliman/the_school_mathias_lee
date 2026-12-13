@@ -122,7 +122,7 @@ Utbildningsnamnen är fritext. `regexp_matches` i en `CASE WHEN` delar in dem i 
 ## Presentation och video
 
 - Presentation: [`presentation/the_skool_presentation.pdf`](presentation/the_skool_presentation.pdf)
-- Video: *<länk till videon>*
+- Video: https://drive.google.com/file/d/1vPgJLdDXRTkJgRxAV_gGvk-__R2odA2S/view?usp=sharing
 
 ## LLM-användning
 
